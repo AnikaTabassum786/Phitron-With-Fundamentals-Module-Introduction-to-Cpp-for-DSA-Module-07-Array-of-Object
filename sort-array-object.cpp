@@ -1,5 +1,5 @@
 
-
+// marks wise sorting
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -18,6 +18,8 @@ bool cmp(Student l, Student r){
    else{
     return false;
    }
+   //short cut
+//    return l.marks<r.marks 
 }
 
 int main()
